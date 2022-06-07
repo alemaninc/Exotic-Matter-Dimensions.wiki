@@ -32,7 +32,7 @@
 * `let exp = `end result of the exponent table in "Axis Cost Reduction" or "Dark Axis Cost Reduction" (or 1 if such a table cannot be found)`
 * `let sb5 = `value of Stardust Boost 5 (or 1 if it is not unlocked)`
 * `cost = cost / div`
-* `if type="Dark X": cost / sb5 ^ basea`
+* `if type="X": cost / sb5 ^ basea`
 * `cost = cost ^ exp`
 
 * `return cost`
