@@ -6,8 +6,7 @@
 * `if type=="S" OR type=="Dark S": scale2power = scale2power * 5`
 * `let scale2start = `value visible under the "Axis Superscaling" or "Dark Axis Scaling" section of hidden stats
 * `let scale1power = `percentage under the "Axis Scaling" or "Axis Superscaling" section of hidden stats as an ordinary number
-* `if type=="Dark S":
-→ `scale1power = scale1power * 2`
+* `if type=="Dark S": scale1power = scale1power * 2`
 * `let scale1start = `value visible under the "Axis Scaling" or "Axis Scaling" section of hidden stats
 * `if a > scale2start: a = scale2start^((log(a)/log(scale2start))^(scale2power+1)-log(scale2power+1))+scale2start*(1-1/(scale2power+1))
 * `if a > scale1start: a = scale1start/(scale1power+1)*(scale1power+(a/scale1start)**(scale1power+1))
